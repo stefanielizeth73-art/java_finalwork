@@ -1,0 +1,29 @@
+# === Java 编译产物 ===
+*.class
+*.jar
+*.war
+*.ear
+out/
+
+# === 日志 ===
+logs/
+*.log
+
+# === IDE ===
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+bin/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# === 临时文件 ===
+*.tmp
+*.bak
